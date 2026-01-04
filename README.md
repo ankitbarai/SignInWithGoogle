@@ -1,0 +1,1 @@
+add google-sign-in package in project through flutter dev
